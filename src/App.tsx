@@ -246,7 +246,7 @@ function SiteHeader({ onCasePage }: { onCasePage: boolean }) {
     };
   }, [onCasePage]);
   return (
-    <header className="site-header">
+    <header className={onCasePage ? "site-header site-header--case" : "site-header"}>
       <a href={homeHref("#top")} onClick={navigatePortfolio} className="brand-mark" aria-label="李维，返回首页">
         <img
           className="brand-logo"
@@ -690,7 +690,7 @@ function Contact() {
     <footer className="contact" id="contact" aria-labelledby="contact-title">
       <div className="container contact-inner">
         <div className="contact-copy">
-          <h2 id="contact-title">期待下一次<br />有价值的商业视觉合作。</h2>
+          <h2 id="contact-title">期待下一次 ，<br />不止于好看的<br />视觉合作。</h2>
           <div className="contact-panel">
             <a href={`mailto:${contacts.email}`} aria-label={`发送邮件 · ${contacts.email}`}>
               <Mail size={19} aria-hidden="true" />
