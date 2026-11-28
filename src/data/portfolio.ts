@@ -50,7 +50,7 @@ export const contacts = {
   role: "视觉设计师",
   location: "河北 石家庄",
   phone: "15931675970",
-  email: "501705971@qq.com",
+  email: "bigzhaozhao@163.com",
   behance: "www.behance.net/zhaozhao0812",
 };
 
